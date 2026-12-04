@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "megu-kyun",
+  "display_name": "小慈・全方位キュン♡",
+  "description": "戴红色王冠、系着兔子腰饰的藤島慈 Q 版智能伙伴。",
+  "based_on": "《Link！Like！ラブライブ！》［全方位キュン♡］藤島慈。参考用户提供的红王冠 Q 版图；此文件是为私人伙伴重新制作的动画素材。",
+  "spritesheet": {
+    "path": "spritesheet-v2.png",
+    "mime_type": "image/png",
+    "version": 2,
+    "width": 1536,
+    "height": 2288,
+    "bytes": 2798875,
+    "sha256": "cb9a112c30733645349790d121819817ff9d2f002c887bd31bd9ba0b2c13ed4b",
+    "cell_width": 192,
+    "cell_height": 208,
+    "columns": 8,
+    "rows": 11,
+    "frames_per_row": [
+      6,
+      8,
+      8,
+      4,
+      5,
+      8,
+      6,
+      6,
+      6,
+      8,
+      8
+    ]
+  },
+  "animation_rows": [
+    "idle",
+    "running-right",
+    "running-left",
+    "waving",
+    "jumping",
+    "failed",
+    "waiting",
+    "running",
+    "review"
+  ],
+  "look_rows_clockwise_degrees": [
+    [
+      0,
+      22.5,
+      45,
+      67.5,
+      90,
+      112.5,
+      135,
+      157.5
+    ],
+    [
+      180,
+      202.5,
+      225,
+      247.5,
+      270,
+      292.5,
+      315,
+      337.5
+    ]
+  ],
+  "validation": {
+    "date": "2026-12-03",
+    "sprite_version": 2,
+    "required_frames": 73,
+    "transparent_unused_cells": 15,
+    "jump_lift_pixels": 37,
+    "jump_landing_delta_pixels": 0,
+    "local_quality_passed": true,
+    "platform_preflight_passed": true
+  },
+  "original_activation_scope": "当前 Dot；未更改 Work 已选伙伴。"
+}
