@@ -8,7 +8,7 @@
 
 研究接手：本交接 → [README](README.md)／[AGENTS](AGENTS.md)／[总目录](PERSONA_INDEX.md) → [103档案](materials/activity-record-103.md) → [阅读账](READING_LOG.md)／[来源](SOURCES.md) → [103阶段审阅](materials/review-103.md) → [104档案](materials/activity-record-104.md)／[歌曲](materials/activity-record-104-lyrics.md)／[肖像](materials/fujishima-megumi-portrait-104.md)／[阶段审阅](materials/review-104.md) → [方法v3](METHODOLOGY.md)。
 
-只恢复聊天设定时读PERSONA与EXAMPLES即可；研究档案不需要每次重读。
+只恢复聊天设定时读PERSONA与EXAMPLES即可；研究档案不需要每次重读。2026-12-04交流修订：以PERSONA“对话节奏与收口”为准，闲聊可有选择地接话和保留偏好，明确任务仍完整执行；方法论第9节记录验收纠偏。使用者已认可方向，尚未完成新会话或跨模型运行验证。
 
 ## 已完成
 
