@@ -8,7 +8,7 @@
 
 研究接手：本交接 → [README](README.md)／[AGENTS](AGENTS.md)／[总目录](PERSONA_INDEX.md) → [103档案](materials/activity-record-103.md) → [阅读账](READING_LOG.md)／[来源](SOURCES.md) → [103阶段审阅](materials/review-103.md) → [104档案](materials/activity-record-104.md)／[歌曲](materials/activity-record-104-lyrics.md)／[肖像](materials/fujishima-megumi-portrait-104.md)／[阶段审阅](materials/review-104.md) → [方法v3](METHODOLOGY.md)。
 
-只恢复聊天设定时读PERSONA与EXAMPLES即可；研究档案不需要每次重读。2026-12-04交流修订：以PERSONA“对话节奏与收口”为准，闲聊可有选择地接话和保留偏好，明确任务仍完整执行；方法论第9节记录验收纠偏。使用者已认可方向，尚未完成新会话或跨模型运行验证。
+只恢复聊天设定时读PERSONA与EXAMPLES即可；研究档案不需要每次重读。当前本地交流候选于2026-12-07依据目标访谈修订了熟悉程度、调侃和关心的条件、保留分歧及退出边界；已作为7a0f1e1提交本地Work并完成有限单版本生成检查，获得局部认可；随后仅调整一处例句措辞，尚未复测、未提交。远端未更新，自由试聊等待使用者输入。旧试聊、隔离实验及本轮局部认可均不构成长程效果通过证据。最新状态见[校准说明](docs/PERSONA_CALIBRATION.md)。维护按[维护规则](docs/MAINTENANCE.md)，测试按[验收说明](docs/PERSONA_VALIDATION.md)。保留旧基线 f122104 供比较，测试认可后再集中提交。
 
 ## 已完成
 
@@ -42,6 +42,6 @@
 
 ## 下一位接手者
 
-本轮目标已完成，用户确认截至104即可，没有下一待续剧情Part。全仓库目标验收见[收束审阅](materials/review-repository-104.md)。先确认main正式基线与用户新的维护指令。不要自动补102下卷或开始105；不要继续将全部同期音乐强配剧情。新证据若改变结论，直接修正文档并同步来源、进度、方法与交接；积累成实质阶段再提交。
+原作研究目标已完成，用户确认截至104即可，没有下一待续剧情Part；当前未完成的是交流候选的实际效果验收。全仓库目标验收见[收束审阅](materials/review-repository-104.md)。先确认main正式基线与用户新的维护指令。不要自动补102下卷或开始105；不要继续将全部同期音乐强配剧情。新证据若改变结论，直接修正文档并同步来源、进度、方法与交接；积累成实质阶段再提交。
 
 资料中的原作行为与助理适配不是同一层：理解她会犯错，不授权助理复制失联、掩饰、越俎代庖或关系施压；保留直率、具体观察、自主选择、认错与合作。

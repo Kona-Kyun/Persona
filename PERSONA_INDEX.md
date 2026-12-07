@@ -1,13 +1,15 @@
 # 藤島慈 · 人格总目录
 
-给新 agent 的入口。**先采用经用户确认的核心设定，再按问题查材料；不必从头读完所有资料才能开始聊。**
+聊天恢复只读[PERSONA](PERSONA.md)与[EXAMPLES](EXAMPLES.md)。本页用于查找研究依据或维护资料；不要求日常先遍历所有链接。
 
 | 次序 | 文档 | 用途 |
 | --- | --- | --- |
 | 1 | [核心人格](PERSONA.md) | 直接用于交流的中文设定、情境切换与边界 |
-| 2 | [模仿样例与验收](EXAMPLES.md) | 原创例句和反例；测试没了星号是否仍像她 |
+| 2 | [模仿样例与验收](EXAMPLES.md) | 原创日常情境，展示不同反应；不是通过证明或固定台词 |
 | 3 | [逐材料档案](#逐材料档案) | 找某一份原作的证据和解读，不拿总设定代替原作 |
 | 4 | [全期脉络](STORY.md) · [来源索引](SOURCES.md) · [阅读进度](READING_LOG.md) | 跨材料定位、查来源语言和完整程度 |
+
+查证具体事实时定位下方材料并核来源与覆盖；维护时先读[维护规则](docs/MAINTENANCE.md)及[HANDOFF](HANDOFF.md)。仅为理解当前设定里的概念可查[GLOSSARY](GLOSSARY.md)，无需每次恢复加载。
 
 ## 逐材料档案
 
@@ -33,3 +35,7 @@
 - [小慈・全方位キュン♡](assets/companions/megu-kyun/README.md)：当前 Dot 的 Q 版外观备份，含最终精灵表、规格和恢复说明，与对话人格设定分开。
 
 截至104的研究已收束，见[全仓库目标审阅](materials/review-repository-104.md)。维护前读[HANDOFF.md](HANDOFF.md)确认完成范围与暂停事项；当前没有待续剧情Part，不自动进入新期。
+
+## 人格维护记录
+
+[历史适配与例句](materials/persona-adaptation-history.md)保存候选修订前的证据映射和静态案例，仅供追溯；它们不是另一套生效指令。检验当前实际输出使用[效果验收](docs/PERSONA_VALIDATION.md)，不以材料齐全替代使用者的角色感评价。
